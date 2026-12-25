@@ -2,8 +2,8 @@
 
 require_once 'functions.php';
 
-$mark1 = 40;
-$mark2 = 50;
+$mark1 = 60;
+$mark2 = 30;
 
 $total = addMarks($mark1, $mark2);
 $result = checkResult($total);
@@ -19,7 +19,7 @@ $result = checkResult($total);
 
     <h1>Welcome to Student Portal</h1>
 
-    <h2>PHP CI/CD Project</h2>
+    <h2>PHP CI/CD Project - Version 2.0</h2>
 
     <p>First Mark: <?= $mark1 ?></p>
 
@@ -30,6 +30,8 @@ $result = checkResult($total);
     <p>Result: <?= $result ?></p>
 
     <p>Deployed using GitHub Actions and Render</p>
+
+    <p>Automatic CI/CD Deployment Successful!</p>
 
 </body>
 </html>
