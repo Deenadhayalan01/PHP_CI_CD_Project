@@ -2,7 +2,7 @@
 
 require_once 'functions.php';
 
-$mark1 = 100;
+$mark1 = 60;
 $mark2 = 30;
 
 $total = addMarks($mark1, $mark2);
